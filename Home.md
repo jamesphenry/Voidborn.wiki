@@ -31,6 +31,12 @@ Our goal with *Voidborn* is to create a deeply immersive experience where player
 
 ---
 
+## WIP Sections
+
+- [Star System Design](StarSystemStructure) - Star system design documentation
+
+---
+
 Feel free to explore the links above to dive deeper into the game mechanics, world-building, and systems design. We're excited to have you on board as we work to make *Voidborn* an unforgettable experience!
 
 **Stay tuned for updates, and happy exploring!**

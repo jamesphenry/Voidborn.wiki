@@ -25,4 +25,4 @@ Welcome to the Voidborn Wiki! Below is a list of pages you can explore to learn 
 
 # WIP
 
-[Star System Design](StarSystemStructure) - Star system design documentation
+- [Star System Design](StarSystemStructure) - Star system design documentation
