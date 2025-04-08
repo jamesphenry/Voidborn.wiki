@@ -20,14 +20,14 @@ Our goal with *Voidborn* is to create a deeply immersive experience where player
 
 ## Wiki Contents
 
-- [Game Overview](./Home.md)
-- [Core Mechanics](./CoreMechanics.md)
-- [Universe Design](./UniverseDesign.md)
-- [Space Combat](./SpaceCombat.md)
-- [Resource Gathering](./ResourceGathering.md)
-- [Ship Management](./ShipManagement.md)
-- [Faction System](./FactionSystem.md)
-- [UI/UX Design](./UIDesign.md)
+- [Game Overview](Home)
+- [Core Mechanics](CoreMechanics)
+- [Universe Design](UniverseDesign)
+- [Space Combat](SpaceCombat)
+- [Resource Gathering](ResourceGathering)
+- [Ship Management](ShipManagement)
+- [Faction System](FactionSystem)
+- [UI/UX Design](UIDesign)
 
 ---
 
